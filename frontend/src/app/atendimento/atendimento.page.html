@@ -1,0 +1,74 @@
+<ion-header class="ion-no-border">
+  <ion-toolbar class="header-azul">
+    <ion-buttons slot="start">
+      <ion-back-button defaultHref="/inicio-atendente" text=""></ion-back-button>
+    </ion-buttons>
+    <ion-title class="titulo-header">Atendimento</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content class="ion-padding bg-cinza">
+  <!-- Card Superior da Senha -->
+  <div class="card-senha-atual">
+    <div class="card-header-flex">
+      <div class="circulo-sp">SP</div>
+      <div class="info-senha">
+        <span class="label-senha-topo">Senha</span>
+        <h1>SP 001</h1>
+        <p class="label-guiche">Guichê 2</p>
+      </div>
+      <div class="badge-ultima-chamada">Última chamada</div>
+    </div>
+  </div>
+
+  <!-- Card de Detalhes -->
+  <div class="card-detalhes">
+    <ion-list lines="full" class="lista-detalhes">
+      <ion-item>
+        <ion-icon name="ribbon-outline" slot="start" class="icone-detalhe"></ion-icon>
+        <ion-label class="label-titulo">Tipo</ion-label>
+        <ion-note slot="end" class="nota-item"><strong>Prioritária</strong></ion-note>
+      </ion-item>
+
+      <ion-item>
+        <ion-icon name="time-outline" slot="start" class="icone-detalhe"></ion-icon>
+        <ion-label class="label-titulo">Tempo médio</ion-label>
+        <ion-note slot="end" class="nota-item"><strong>15 min</strong></ion-note>
+      </ion-item>
+
+      <ion-item lines="none">
+        <ion-icon name="person-circle-outline" slot="start" class="icone-detalhe"></ion-icon>
+        <ion-label class="label-titulo">Cliente</ion-label>
+        <ion-note slot="end" class="nota-item"><strong>Em atendimento</strong></ion-note>
+      </ion-item>
+    </ion-list>
+  </div>
+
+  <!-- Botões de Ação -->
+  <div class="acoes-container">
+    <button class="btn-acao btn-iniciar">
+      Iniciar Atendimento
+    </button>
+
+    <button class="btn-acao btn-cancelar" routerLink="/inicio-atendente">
+      Cancelar
+    </button>
+
+    <button class="btn-acao btn-chamar">
+      Chamar novamente
+    </button>
+  </div>
+</ion-content>
+
+<ion-footer class="ion-no-border">
+  <div class="footer-nav">
+    <div class="nav-item" routerLink="/inicio-atendente">
+      <ion-icon name="home"></ion-icon>
+      <span>Início</span>
+    </div>
+    <div class="nav-item ativo">
+      <ion-icon name="menu"></ion-icon>
+      <span>Painel</span>
+    </div>
+  </div>
+</ion-footer>

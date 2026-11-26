@@ -1,0 +1,136 @@
+.titulo-header {
+  font-size: 18px;
+  font-weight: 700;
+  letter-spacing: 0.3px;
+}
+
+.filtros-container {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 16px;
+}
+
+.btn-filtro {
+  flex: 1;
+  height: 38px;
+  border-radius: 15px; // Ajustado para 15px conforme solicitado
+  border: none;
+  background: #ffffff;
+  font-size: 13px;
+  font-weight: 700;
+  color: #475569;
+  cursor: pointer;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+  transition: all 0.2s ease;
+
+  &.ativo {
+    background: #0A4DA2;
+    color: #ffffff;
+  }
+
+  &.sp {
+    color: #EB445A;
+    background: #fef2f2;
+
+    &.ativo {
+      background: #EB445A;
+      color: #ffffff;
+    }
+  }
+
+  &.se {
+    color: #1464C8;
+    background: #eff6ff;
+
+    &.ativo {
+      background: #1464C8;
+      color: #ffffff;
+    }
+  }
+
+  &.sg {
+    color: #15803d;
+    background: #f0fdf4;
+
+    &.ativo {
+      background: #2DD36F;
+      color: #064e3b;
+    }
+  }
+}
+
+.card-tabela-fila {
+  background: #ffffff;
+  border-radius: 14px;
+  padding: 16px 12px;
+  box-shadow: 0 4px 12px rgba(10, 77, 162, 0.08);
+}
+
+.cabecalho-fila {
+  font-size: 13px;
+  font-weight: 700;
+  color: #2563EB;
+  border-bottom: 2px solid #e2e8f0;
+  padding-bottom: 10px;
+  margin-bottom: 6px;
+}
+
+.linha-fila {
+  padding: 12px 0;
+  border-bottom: 1px solid #f1f5f9;
+
+  &:last-child {
+    border-bottom: none;
+    padding-bottom: 2px;
+  }
+}
+
+.coluna-senha {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.icone-usuario {
+  font-size: 22px;
+}
+
+.numero-senha {
+  font-size: 15px;
+  font-weight: 800;
+}
+
+.badge-tipo {
+  font-size: 12px;
+  padding: 4px 12px;
+  font-weight: 800;
+  border-radius: 12px; // Mantido em 12px conforme solicitado
+  border: none;
+  display: inline-block;
+
+  &.sp {
+    background-color: #fef2f2;
+    color: #EB445A;
+  }
+
+  &.se {
+    background-color: #eff6ff;
+    color: #1464C8;
+  }
+
+  &.sg {
+    background-color: #f0fdf4;
+    color: #15803d;
+  }
+}
+
+.status-aguardando {
+  font-size: 13px;
+  font-weight: 600;
+  color: #1464C8;
+}
+
+.posicao-num {
+  font-size: 14px;
+  color: #1e293b;
+}

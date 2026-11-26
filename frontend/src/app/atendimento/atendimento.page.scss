@@ -1,0 +1,161 @@
+.titulo-header {
+  font-size: 18px;
+  font-weight: 700;
+  letter-spacing: 0.3px;
+}
+
+.card-senha-atual {
+  background: #ffffff;
+  border-radius: 14px;
+  padding: 16px;
+  margin-bottom: 16px;
+  box-shadow: 0 4px 12px rgba(10, 77, 162, 0.08);
+}
+
+.card-header-flex {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.circulo-sp {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  background-color: #EB445A; // Fundo vermelho forte
+  color: #faf4f4;            // Fonte bem mais clara
+  font-weight: 800;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 16px;
+}
+
+.info-senha {
+  flex: 1;
+  margin-left: 14px;
+
+  .label-senha-topo {
+    font-size: 12px;
+    color: #0A4DA2; // Azul escuro
+    font-weight: 700;
+  }
+
+  h1 {
+    margin: 2px 0;
+    font-size: 20px;
+    font-weight: 800;
+    color: #0A4DA2;
+  }
+
+  .label-guiche {
+    margin: 0;
+    font-size: 13px;
+    color: #0A4DA2; // Azul escuro
+    font-weight: 700;
+  }
+}
+
+.badge-ultima-chamada {
+  background-color: #eab308; // Amarelo quente
+  color: #ffffff;            // Fonte branca
+  font-size: 11px;
+  font-weight: 700;
+  padding: 6px 12px;
+  border-radius: 15px;
+}
+
+.card-detalhes {
+  background: #ffffff;
+  border-radius: 14px;
+  margin-bottom: 20px;
+  box-shadow: 0 4px 12px rgba(10, 77, 162, 0.08);
+  overflow: hidden;
+}
+
+.lista-detalhes {
+  background: transparent;
+  padding: 4px 0;
+
+  ion-item {
+    --background: transparent;
+    --padding-start: 16px;
+    --padding-end: 16px;
+    font-size: 14px;
+  }
+}
+
+.icone-detalhe {
+  font-size: 20px;
+  color: #0A4DA2; // Ícones em azul escuro e destacados
+}
+
+.label-titulo {
+  font-weight: 600;
+  color: #0A4DA2;
+}
+
+.nota-item {
+  color: #0A4DA2;       // Azul escuro
+  font-size: 13px;      
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  height: 100%;
+}
+
+.acoes-container {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding: 0 4px;
+}
+
+.btn-acao {
+  width: 100%;
+  height: 44px;
+  border-radius: 12px;
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+  border: none;
+  transition: all 0.2s ease;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.04);
+}
+
+/* Iniciar Atendimento: Verde quente, texto branco */
+.btn-iniciar {
+  background-color: #16a34a; 
+  color: #ffffff;
+
+  &:hover {
+    background-color: #15803d;
+  }
+}
+
+/* Cancelar: Fundo branco, borda e texto em azul escuro */
+.btn-cancelar {
+  background-color: #ffffff;
+  color: #0A4DA2;
+  border: 2px solid #0A4DA2;
+
+  &:hover {
+    background-color: #f8fafc;
+  }
+}
+
+/* Chamar novamente: Amarelo bem quente e vivo, texto branco */
+.btn-chamar {
+  background-color: #eab308; // Amarelo vibrante/quente
+  color: #ffffff;            // Fonte branca
+
+  &:hover {
+    background-color: #ca8a04;
+  }
+}
+/* Aproxima os textos dos ícones nas linhas de detalhes */
+.lista-detalhes ion-item {
+  ion-icon[slot="start"] {
+    margin-right: 12px; // Diminui o espaço padrão entre o ícone e o texto (o padrão do Ionic costuma ser maior)
+  }
+}
