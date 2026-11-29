@@ -64,3 +64,24 @@ A confirmação exibiu SG 011, tipo Geral e emissão em 29/11/2026 às 18:39. �
 ### Resultado do teste
 
 Aprovado para a verificação descrita.
+
+## 4. Validação da tela de Login do atendente
+
+- **Arquivo da evidência:** 04-login.jpg
+- **Ambiente do teste:** `http://localhost:4200/login-atendente`
+- **Data do teste:** 29/11/2026
+- **Responsável pelo registro:** Vinicius Costa (execução assistida)
+
+### Descrição do teste
+
+Acessar “Fazer login” e entrar com a conta de teste do projeto.
+
+### Elementos validados na tela
+
+O formulário apresentou usuário, senha, “Entrar” e “Esqueci minha senha”. O login com a conta de teste abriu a área do atendente.
+
+![Login do atendente](04-login.jpg)
+
+### Resultado do teste
+
+Aprovado para a verificação descrita.
