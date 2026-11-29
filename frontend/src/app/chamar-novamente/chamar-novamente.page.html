@@ -1,0 +1,42 @@
+<ion-header class="ion-no-border">
+  <ion-toolbar class="header-chamada">
+    <ion-buttons slot="start">
+      <ion-back-button defaultHref="/atendimento" text=""></ion-back-button>
+    </ion-buttons>
+    <ion-title>Chamar Novamente</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content class="chamada-content">
+  @if (senhaAtual; as pass) {
+  <main class="chamada-page">
+    <section class="senha-resumo" aria-label="Senha a chamar novamente">
+      <div class="senha-sigla" [ngClass]="pass.acronym.toLowerCase()">{{ pass.acronym }}</div>
+      <div class="senha-info">
+        <h1>{{ numeroSenha }}</h1>
+        <p>{{ guiche }}</p>
+      </div>
+      <span class="ultima-chamada">Última chamada</span>
+    </section>
+
+    <section class="aviso-cliente" role="note">
+      <ion-icon name="warning" aria-hidden="true"></ion-icon>
+      <p>O cliente não compareceu. Deseja chamar novamente esta senha?</p>
+    </section>
+
+    <div class="acoes-chamada">
+      <ion-button class="chamar-button" expand="block" (click)="chamarNovamente()">
+        Chamar novamente
+      </ion-button>
+      <ion-button class="cancelar-button" expand="block" fill="outline" routerLink="/atendimento">
+        Cancelar
+      </ion-button>
+    </div>
+  </main>
+  } @else {
+  <div class="senha-indisponivel">
+    <p>Não há senha selecionada para chamar novamente.</p>
+    <ion-button routerLink="/atendimento" fill="outline">Voltar</ion-button>
+  </div>
+  }
+</ion-content>

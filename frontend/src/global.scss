@@ -98,7 +98,7 @@
   color: #64748b;
   text-decoration: none;
   cursor: pointer;
-
+}
   ion-icon {
     font-size: 22px;
     margin-bottom: 2px;
@@ -108,4 +108,14 @@
     color: #0A4DA2;
     font-weight: 700;
   }
+ion-toast.ticket-exists-toast {
+  --background: #0d3b87;
+  --color: #ffffff;
+  --border-radius: 12px;
+  --box-shadow: 0 6px 18px rgb(13 59 135 / 24%);
+}
+
+ion-toast.ticket-exists-toast::part(container) {
+  margin-inline-start: auto;
+  margin-inline-end: 16px;
 }

@@ -8,16 +8,17 @@
 </ion-header>
 
 <ion-content class="ion-padding bg-cinza">
+  @if (senhaAtual; as pass) {
   <!-- Card Superior da Senha -->
   <div class="card-senha-atual">
     <div class="card-header-flex">
-      <div class="circulo-sp">SP</div>
+      <div class="circulo-sp" [ngClass]="pass.acronym.toLowerCase()">{{ pass.acronym }}</div>
       <div class="info-senha">
         <span class="label-senha-topo">Senha</span>
-        <h1>SP 001</h1>
-        <p class="label-guiche">Guichê 2</p>
+        <h1>{{ numeroSenha }}</h1>
+        <p class="label-guiche">{{ pass.guiche || 'Guichê a definir' }}</p>
       </div>
-      <div class="badge-ultima-chamada">Última chamada</div>
+      <div class="badge-ultima-chamada">Próxima chamada</div>
     </div>
   </div>
 
@@ -27,26 +28,26 @@
       <ion-item>
         <ion-icon name="ribbon-outline" slot="start" class="icone-detalhe"></ion-icon>
         <ion-label class="label-titulo">Tipo</ion-label>
-        <ion-note slot="end" class="nota-item"><strong>Prioritária</strong></ion-note>
+        <ion-note slot="end" class="nota-item"><strong>{{ tipoSenha }}</strong></ion-note>
       </ion-item>
 
       <ion-item>
         <ion-icon name="time-outline" slot="start" class="icone-detalhe"></ion-icon>
         <ion-label class="label-titulo">Tempo médio</ion-label>
-        <ion-note slot="end" class="nota-item"><strong>15 min</strong></ion-note>
+        <ion-note slot="end" class="nota-item"><strong>{{ tempoMedio }}</strong></ion-note>
       </ion-item>
 
       <ion-item lines="none">
         <ion-icon name="person-circle-outline" slot="start" class="icone-detalhe"></ion-icon>
         <ion-label class="label-titulo">Cliente</ion-label>
-        <ion-note slot="end" class="nota-item"><strong>Em atendimento</strong></ion-note>
+        <ion-note slot="end" class="nota-item"><strong>{{ pass.status || 'Aguardando' }}</strong></ion-note>
       </ion-item>
     </ion-list>
   </div>
 
   <!-- Botões de Ação -->
   <div class="acoes-container">
-    <button class="btn-acao btn-iniciar">
+    <button class="btn-acao btn-iniciar" (click)="iniciarAtendimento()">
       Iniciar Atendimento
     </button>
 
@@ -54,10 +55,16 @@
       Cancelar
     </button>
 
-    <button class="btn-acao btn-chamar">
+    <button class="btn-acao btn-chamar" (click)="chamarNovamente()">
       Chamar novamente
     </button>
   </div>
+  } @else {
+  <div class="fila-vazia">
+    <ion-icon name="ticket-outline" aria-hidden="true"></ion-icon>
+    <p>Não há senhas aguardando atendimento.</p>
+  </div>
+  }
 </ion-content>
 
 <ion-footer class="ion-no-border">

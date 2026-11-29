@@ -51,6 +51,14 @@ const routes: Routes = [
   {
     path: 'atendimento',
     loadChildren: () => import('./atendimento/atendimento.module').then( m => m.AtendimentoPageModule)
+  },
+  {
+    path: 'iniciar-atendimento',
+    loadChildren: () => import('./iniciar-atendimento/iniciar-atendimento.module').then( m => m.IniciarAtendimentoPageModule)
+  },
+  {
+    path: 'chamar-novamente',
+    loadChildren: () => import('./chamar-novamente/chamar-novamente.module').then( m => m.ChamarNovamentePageModule)
   }
 
 
