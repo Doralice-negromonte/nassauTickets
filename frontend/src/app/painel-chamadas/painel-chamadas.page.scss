@@ -1,0 +1,71 @@
+.icone-menu {
+  font-size: 26px;
+  color: #ffffff;
+}
+
+.titulo-header {
+  font-size: 18px;
+  font-weight: 700;
+  letter-spacing: 0.3px;
+}
+
+.subtitulo-painel {
+  text-align: left;
+  font-size: 16px; // Fonte um pouco menor
+  font-weight: 700;
+  color: #0A4DA2;
+  margin: 6px 0 14px 4px;
+}
+
+.card-tabela-painel {
+  background: #ffffff;
+  border-radius: 14px;
+  padding: 16px 14px;
+  box-shadow: 0 4px 12px rgba(10, 77, 162, 0.08);
+}
+
+.cabecalho-painel {
+  font-size: 13px;
+  font-weight: 700;
+  color: #2563EB; // Azul mais claro e destacado
+  border-bottom: 2px solid #e2e8f0;
+  padding-bottom: 10px;
+  margin-bottom: 6px;
+}
+
+.linha-painel {
+  padding: 14px 0;
+  border-bottom: 1px solid #f1f5f9;
+
+  &:last-child {
+    border-bottom: none;
+    padding-bottom: 4px;
+  }
+}
+
+.coluna-senha {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.icone-usuario {
+  font-size: 24px;
+}
+
+.numero-senha {
+  font-size: 16px;
+  font-weight: 800; // A cor agora vem direto do TypeScript combinando com o ícone
+}
+
+.texto-guiche {
+  font-size: 15px;
+  font-weight: 600;
+  color: #334155;
+}
+
+.texto-horario {
+  font-size: 15px;
+  font-weight: 700;
+  color: #475569;
+}

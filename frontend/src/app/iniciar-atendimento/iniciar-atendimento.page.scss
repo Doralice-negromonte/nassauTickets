@@ -1,0 +1,133 @@
+.header-atendimento {
+  --background: #0d4b9f;
+  --color: #ffffff;
+  --min-height: 64px;
+
+  ion-back-button {
+    --color: #ffffff;
+    --icon-font-size: 25px;
+  }
+
+  ion-title {
+    font-size: 18px;
+    font-weight: 700;
+  }
+}
+
+.atendimento-content {
+  --background: #f4f8fc;
+}
+
+.atendimento-page {
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  min-height: 100%;
+  gap: 18px;
+  padding: 22px 16px 20px;
+  color: #123a7a;
+}
+
+.senha-atual {
+  padding: 4px 0 2px;
+  text-align: center;
+
+  h1 {
+    margin: 0;
+    color: #123a7a;
+    font-size: 34px;
+    font-weight: 800;
+    line-height: 1.15;
+  }
+
+  p {
+    margin: 4px 0 0;
+    color: #244a7d;
+    font-size: 18px;
+    font-weight: 600;
+  }
+}
+
+.cronometro-card {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  min-height: 104px;
+  padding: 18px 20px;
+  border-radius: 16px;
+  background: #e6f2ff;
+
+  > ion-icon {
+    flex: 0 0 auto;
+    color: #1264c8;
+    font-size: 44px;
+  }
+}
+
+.cronometro-info {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+
+  span {
+    color: #31547f;
+    font-size: 14px;
+    font-weight: 600;
+  }
+
+  strong {
+    color: #123a7a;
+    font-size: 30px;
+    font-weight: 800;
+    font-variant-numeric: tabular-nums;
+    line-height: 1.1;
+  }
+}
+
+.detalhes-atendimento {
+  display: flex;
+  flex-direction: column;
+  padding: 4px 20px;
+  border-radius: 16px;
+  background: #ffffff;
+}
+
+.detalhe-linha {
+  display: grid;
+  grid-template-columns: 28px minmax(0, 1fr) minmax(0, auto);
+  align-items: center;
+  gap: 10px;
+  min-height: 54px;
+  color: #31547f;
+  font-size: 14px;
+
+  ion-icon {
+    color: #1d4d8c;
+    font-size: 22px;
+  }
+
+  strong {
+    color: #123a7a;
+    font-size: 14px;
+    text-align: right;
+  }
+}
+
+.finalizar-button {
+  margin: auto 0 0;
+  --background: #f12f43;
+  --background-activated: #cf2637;
+  --border-radius: 12px;
+  --box-shadow: 0 4px 10px rgb(241 47 67 / 18%);
+  min-height: 56px;
+  color: #fff;
+  font-size: 14px;
+  font-weight: 700;
+}
+
+@media (min-width: 600px) {
+  .atendimento-page {
+    width: min(100%, 560px);
+    margin: 0 auto;
+  }
+}

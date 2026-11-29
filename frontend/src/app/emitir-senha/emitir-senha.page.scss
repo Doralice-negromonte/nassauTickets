@@ -1,0 +1,247 @@
+ion-toolbar {
+  --background: #0d3b87;
+  --color: #ffffff;
+  --min-height: 64px;
+}
+
+ion-back-button {
+  --color: #ffffff;
+  --icon-font-size: 26px;
+}
+
+ion-title {
+  font-weight: 700;
+  font-size: 20px;
+}
+
+ion-content {
+  --background: #ffffff;
+}
+
+.title-sec {
+  margin: 8px 0 24px;
+  font-size: 24px;
+  font-weight: 800;
+  line-height: 1.2;
+  color: #0d2a5c;
+}
+
+.list-cards {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.option-card {
+  position: relative;
+  overflow: hidden; 
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  min-height: 92px;
+  padding-right: 18px;
+  border-radius: 20px;
+  background: var(--background);
+  color: var(--text);
+  cursor: pointer;
+  user-select: none;
+  -webkit-tap-highlight-color: transparent;
+
+  &:focus-visible {
+    outline: 3px solid var(--color);
+    outline-offset: 2px;
+  }
+}
+
+.icon-box {
+  flex: 0 0 auto;
+  align-self: stretch;
+  width: 84px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 20px;
+  background: var(--color);
+  color: #ffffff;
+
+  ion-icon {
+    font-size: 40px;
+  }
+}
+
+.info-box {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.sigla {
+  font-size: 26px;
+  font-weight: 800;
+  line-height: 1.1;
+  color: var(--text);
+}
+
+.desc {
+  margin-top: 2px;
+  font-size: 15px;
+  font-weight: 500;
+  color: var(--light-text);
+}
+
+.arrow-icon {
+  flex: 0 0 auto;
+  font-size: 20px;
+  color: var(--text);
+}
+
+.red {
+  --color: #e24a5e;
+  --background: #fdeef0;
+  --text: #d12f47;
+  --light-text: #d12f47;
+}
+
+.blue {
+  --color: #2f7be5;
+  --background: #e9f1fd;
+  --text: #123a7a;
+  --light-text: #2a5ca8;
+}
+
+.green {
+  --color: #1f8a4c;
+  --background: #e7f4ec;
+  --text: #17653a;
+  --light-text: #1f7a45;
+}
+
+ion-tab-bar {
+  --background: #ffffff;
+  --color: #7a869a;
+  --color-selected: #0d3b87;
+  border-top: 1px solid #e3e8f0;
+}
+
+.confirmation-content {
+  --background: #f3f8fc;
+}
+
+.confirmation-page {
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  min-height: 100%;
+  padding: 22px 20px 16px;
+  color: #123a7a;
+}
+
+.success-icon {
+  display: grid;
+  place-items: center;
+  align-self: center;
+  width: 76px;
+  height: 76px;
+  border-radius: 50%;
+  background: #20a45a;
+  color: #ffffff;
+
+  ion-icon {
+    font-size: 48px;
+    --ionicon-stroke-width: 3.5rem;
+  }
+}
+
+.confirmation-page h1 {
+  margin: 12px 0 22px;
+  color: #123a7a;
+  font-size: 26px;
+  font-weight: 800;
+  text-align: center;
+}
+
+.ticket-card,
+.ticket-details {
+  border: 1px solid #e6edf4;
+  border-radius: 18px;
+  background: #ffffff;
+  box-shadow: 0 4px 14px rgb(18 58 122 / 6%);
+}
+
+.ticket-card {
+  padding: 14px 12px 16px;
+  text-align: center;
+}
+
+.ticket-label,
+.ticket-number,
+.ticket-date {
+  margin: 0;
+}
+
+.ticket-label {
+  font-size: 20px;
+  font-weight: 700;
+}
+
+.ticket-number {
+  margin: 4px 0;
+  color: #20a45a;
+  font-size: clamp(36px, 11vw, 48px);
+  font-weight: 800;
+  line-height: 1.1;
+}
+
+.ticket-date {
+  color: #526b8f;
+  font-size: 19px;
+  font-weight: 600;
+}
+
+.ticket-details {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  margin-top: 12px;
+  padding: 18px 16px;
+}
+
+.detail-row {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+
+  > ion-icon {
+    flex: 0 0 32px;
+    color: #1d4d8c;
+    font-size: 30px;
+  }
+
+  div {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+  }
+
+  strong {
+    color: #123a7a;
+    font-size: 16px;
+  }
+}
+
+.detail-label {
+  color: #526b8f;
+  font-size: 14px;
+}
+
+.home-button {
+  margin: auto 0 0;
+  --background: #0878ed;
+  --background-activated: #0568d2;
+  --border-radius: 12px;
+  --box-shadow: 0 5px 12px rgb(8 120 237 / 22%);
+  font-size: 16px;
+  font-weight: 700;
+  min-height: 54px;
+}

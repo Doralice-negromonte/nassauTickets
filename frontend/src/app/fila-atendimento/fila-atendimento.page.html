@@ -1,0 +1,71 @@
+<ion-header class="ion-no-border">
+  <ion-toolbar class="header-azul">
+    <ion-buttons slot="start">
+      <ion-back-button defaultHref="/inicio-atendente" text=""></ion-back-button>
+    </ion-buttons>
+    <ion-title class="titulo-header">Fila de Atendimento</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content class="ion-padding bg-cinza">
+  <!-- Botões de Filtro -->
+  <div class="filtros-container">
+    <button class="btn-filtro" [class.ativo]="filtroAtual === 'Todos'" (click)="selecionarFiltro('Todos')">
+      Todos
+    </button>
+    <button class="btn-filtro sp" [class.ativo]="filtroAtual === 'SP'" (click)="selecionarFiltro('SP')">
+      SP
+    </button>
+    <button class="btn-filtro se" [class.ativo]="filtroAtual === 'SE'" (click)="selecionarFiltro('SE')">
+      SE
+    </button>
+    <button class="btn-filtro sg" [class.ativo]="filtroAtual === 'SG'" (click)="selecionarFiltro('SG')">
+      SG
+    </button>
+  </div>
+
+  <!-- Tabela da Fila -->
+  <div class="card-tabela-fila">
+    @if (filaFiltrada.length === 0) {
+    <p class="fila-vazia">Não há senhas aguardando atendimento hoje.</p>
+    } @else {
+    <ion-grid class="ion-no-padding">
+      <ion-row class="cabecalho-fila">
+        <ion-col size="3">Senha</ion-col>
+        <ion-col size="2" class="ion-text-center">Tipo</ion-col>
+        <ion-col size="5" class="ion-text-center">Status</ion-col>
+        <ion-col size="2" class="ion-text-right">Posição</ion-col>
+      </ion-row>
+
+      <ion-row class="linha-fila ion-align-items-center" *ngFor="let item of filaFiltrada">
+        <ion-col size="3" class="coluna-senha">
+          <ion-icon name="person-circle" [color]="item.cor" class="icone-usuario"></ion-icon>
+          <span class="numero-senha" [style.color]="item.corTexto">{{ item.senha }}</span>
+        </ion-col>
+        <ion-col size="2" class="ion-text-center">
+          <span class="badge-tipo" [ngClass]="item.tipo.toLowerCase()">{{ item.tipo }}</span>
+        </ion-col>
+        <ion-col size="5" class="ion-text-center status-aguardando">
+          {{ item.status }}
+        </ion-col>
+        <ion-col size="2" class="ion-text-right posicao-num">
+          <strong>{{ item.posicao }}</strong>
+        </ion-col>
+      </ion-row>
+    </ion-grid>
+    }
+  </div>
+</ion-content>
+
+<ion-footer class="ion-no-border">
+  <div class="footer-nav">
+    <div class="nav-item" routerLink="/inicio-atendente">
+      <ion-icon name="home"></ion-icon>
+      <span>Início</span>
+    </div>
+    <div class="nav-item ativo">
+      <ion-icon name="menu"></ion-icon>
+      <span>Painel</span>
+    </div>
+  </div>
+</ion-footer>
