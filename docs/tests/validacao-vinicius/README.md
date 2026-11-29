@@ -22,3 +22,24 @@ A página apresentou o nome nassauTickets, o subtítulo do laboratório, o sloga
 ### Resultado do teste
 
 Aprovado para a verificação descrita.
+
+## 2. Validação da tela de Emissão de senha
+
+- **Arquivo da evidência:** 02-emissao.jpg
+- **Ambiente do teste:** `http://localhost:4200/emitir-senha`
+- **Data do teste:** 29/11/2026
+- **Responsável pelo registro:** Vinicius Costa (execução assistida)
+
+### Descrição do teste
+
+Abrir “Solicitar senha” e selecionar a categoria Geral.
+
+### Elementos validados na tela
+
+A tela ofereceu SP (Prioritária), SE (Retirada de Exames) e SG (Geral). A seleção de SG abriu o comprovante.
+
+![Emissão de senha](02-emissao.jpg)
+
+### Resultado do teste
+
+Aprovado para a verificação descrita.
