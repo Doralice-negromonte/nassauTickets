@@ -106,3 +106,24 @@ A saudação “Olá, Ana!” e os atalhos de chamada, fila, relatórios e audit
 ### Resultado do teste
 
 Tela verificada com a observação registrada acima.
+
+## 6. Validação da tela de Fila de atendimento
+
+- **Arquivo da evidência:** 06-fila.jpg
+- **Ambiente do teste:** `http://localhost:4200/fila-atendimento`
+- **Data do teste:** 29/11/2026
+- **Responsável pelo registro:** Vinicius Costa (execução assistida)
+
+### Descrição do teste
+
+Localizar na fila a senha SG emitida durante o teste.
+
+### Elementos validados na tela
+
+A tabela mostrou número, tipo, status e posição. A senha 011 apareceu como SG, “Aguardando”, na 11ª posição. Os filtros disponíveis eram Todos, SP, SE e SG.
+
+![Fila de atendimento](06-fila.jpg)
+
+### Resultado do teste
+
+Aprovado para a verificação descrita.
