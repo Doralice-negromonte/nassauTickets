@@ -169,3 +169,24 @@ A confirmação identificou SP 001 e perguntou se a senha deveria ser chamada de
 ### Resultado do teste
 
 Aprovado para a verificação descrita.
+
+## 9. Validação da tela de Atendimento em andamento
+
+- **Arquivo da evidência:** 09-em-andamento.jpg
+- **Ambiente do teste:** `http://localhost:4200/iniciar-atendimento`
+- **Data do teste:** 29/11/2026
+- **Responsável pelo registro:** Vinicius Costa (execução assistida)
+
+### Descrição do teste
+
+Iniciar o atendimento de SP 001 e acionar “Finalizar Atendimento”.
+
+### Elementos validados na tela
+
+A tela exibiu SP 001, Guichê 2, tipo Prioritária e cronômetro em execução. Finalizar retornou à área do atendente. O campo Cliente continuou exibindo “Aguardando” durante o atendimento.
+
+![Atendimento em andamento](09-em-andamento.jpg)
+
+### Resultado do teste
+
+Tela verificada com a observação registrada acima.
