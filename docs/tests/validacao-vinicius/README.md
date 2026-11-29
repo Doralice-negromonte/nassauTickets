@@ -295,3 +295,24 @@ A página apresentou “Tab 2 page”, o link “UI Components” e a navegaçã
 ### Resultado do teste
 
 Aprovado para a verificação descrita.
+
+## 15. Validação da tela de Aba de exemplo 3
+
+- **Arquivo da evidência:** 15-tab3.jpg
+- **Ambiente do teste:** `http://localhost:4200/tabs/tabs/tab3`
+- **Data do teste:** 29/11/2026
+- **Responsável pelo registro:** Vinicius Costa (execução assistida)
+
+### Descrição do teste
+
+Abrir diretamente a rota da aba 3 do modelo Ionic.
+
+### Elementos validados na tela
+
+A página apresentou “Tab 3 page”, o link “UI Components” e a navegação do modelo Ionic.
+
+![Aba de exemplo 3](15-tab3.jpg)
+
+### Resultado do teste
+
+Aprovado para a verificação descrita.
