@@ -253,3 +253,24 @@ A tabela apresentou cinco senhas, de 005 a 001, com guichê e horário. A primei
 ### Resultado do teste
 
 Aprovado para a verificação descrita.
+
+## 13. Validação da tela de Aba de exemplo 1
+
+- **Arquivo da evidência:** 13-tab1.jpg
+- **Ambiente do teste:** `http://localhost:4200/tabs/tabs/tab1`
+- **Data do teste:** 29/11/2026
+- **Responsável pelo registro:** Vinicius Costa (execução assistida)
+
+### Descrição do teste
+
+Abrir diretamente a rota da aba 1 do modelo Ionic.
+
+### Elementos validados na tela
+
+A página apresentou “Tab 1 page”, o link “UI Components” e a navegação do modelo Ionic.
+
+![Aba de exemplo 1](13-tab1.jpg)
+
+### Resultado do teste
+
+Aprovado para a verificação descrita.
