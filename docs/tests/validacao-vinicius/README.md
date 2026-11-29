@@ -85,3 +85,24 @@ O formulário apresentou usuário, senha, “Entrar” e “Esqueci minha senha�
 ### Resultado do teste
 
 Aprovado para a verificação descrita.
+
+## 5. Validação da tela de Área do atendente
+
+- **Arquivo da evidência:** 05-area-atendente.jpg
+- **Ambiente do teste:** `http://localhost:4200/inicio-atendente`
+- **Data do teste:** 29/11/2026
+- **Responsável pelo registro:** Vinicius Costa (execução assistida)
+
+### Descrição do teste
+
+Verificar os destinos disponíveis após o login.
+
+### Elementos validados na tela
+
+A saudação “Olá, Ana!” e os atalhos de chamada, fila, relatórios e auditoria apareceram. O atalho de auditoria está escrito “Auditória”.
+
+![Área do atendente](05-area-atendente.jpg)
+
+### Resultado do teste
+
+Tela verificada com a observação registrada acima.
