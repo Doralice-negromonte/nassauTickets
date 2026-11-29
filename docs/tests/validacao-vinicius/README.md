@@ -43,3 +43,24 @@ A tela ofereceu SP (Prioritária), SE (Retirada de Exames) e SG (Geral). A sele�
 ### Resultado do teste
 
 Aprovado para a verificação descrita.
+
+## 3. Validação da tela de Comprovante de emissão
+
+- **Arquivo da evidência:** 03-comprovante.jpg
+- **Ambiente do teste:** `http://localhost:4200/emitir-senha`
+- **Data do teste:** 29/11/2026
+- **Responsável pelo registro:** Vinicius Costa (execução assistida)
+
+### Descrição do teste
+
+Conferir o retorno da emissão de uma senha geral.
+
+### Elementos validados na tela
+
+A confirmação exibiu SG 011, tipo Geral e emissão em 29/11/2026 às 18:39. “Voltar para início” levou à tela inicial.
+
+![Comprovante de emissão](03-comprovante.jpg)
+
+### Resultado do teste
+
+Aprovado para a verificação descrita.
