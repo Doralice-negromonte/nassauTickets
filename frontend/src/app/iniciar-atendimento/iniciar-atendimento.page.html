@@ -1,0 +1,44 @@
+<ion-header class="ion-no-border">
+  <ion-toolbar class="header-atendimento">
+    <ion-buttons slot="start">
+      <ion-back-button defaultHref="/atendimento" text=""></ion-back-button>
+    </ion-buttons>
+    <ion-title>Atendimento em Andamento</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content class="atendimento-content">
+  <main class="atendimento-page">
+    @if (actualPass; as pass) {
+    <section class="senha-atual" aria-label="Senha em atendimento">
+      <h1>{{pass.ticketNumber}}</h1>
+      <p>{{pass.guiche || "Guichê 2"}}</p>
+    </section>
+
+    <section class="cronometro-card" aria-label="Tempo de atendimento">
+      <ion-icon name="time-outline" aria-hidden="true"></ion-icon>
+      <div class="cronometro-info">
+        <span>Tempo de atendimento</span>
+        <strong>{{ tempoAtendimento }}</strong>
+      </div>
+    </section>
+
+    <section class="detalhes-atendimento" aria-label="Detalhes do atendimento">
+      <div class="detalhe-linha">
+        <ion-icon name="ribbon-outline" aria-hidden="true"></ion-icon>
+        <span class="detalhe-titulo">Tipo</span>
+        <strong>{{pass.type}}</strong>
+      </div>
+      <div class="detalhe-linha">
+        <ion-icon name="person-circle-outline" aria-hidden="true"></ion-icon>
+        <span class="detalhe-titulo">Cliente</span>
+        <strong>{{pass.status}}</strong>
+      </div>
+    </section>
+    }
+
+    <ion-button class="finalizar-button" (click)="endInteraction()" expand="block">
+      Finalizar Atendimento
+    </ion-button>
+  </main>
+</ion-content>

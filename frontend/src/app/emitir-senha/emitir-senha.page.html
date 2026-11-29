@@ -1,3 +1,4 @@
+@if (!passGenerated) {
 <ion-header class="ion-no-border">
   <ion-toolbar>
     <ion-buttons slot="start">
@@ -14,28 +15,23 @@
   <h2 class="title-sec">Selecione o tipo de senha</h2>
 
   <div class="list-cards">
-    <div
-      *ngFor="let item of typesPassword"
-      class="option-card ion-activatable"
-      [ngClass]="item.colorClass"
-      role="button"
-      tabindex="0"
-      [attr.aria-label]="'Emitir senha ' + item.sigla + ' - ' + item.desc"
-      (click)="selecionarSenha(item)"
-      (keydown.enter)="selecionarSenha(item)"
-    >
+    @for (item of typesPassword; track item.acronym) {
+    <div class="option-card ion-activatable" [ngClass]="item.colorClass"
+      role="button" tabindex="0" [attr.aria-label]="'Emitir senha ' + item.acronym + ' - ' + item.desc"
+      (click)="selectPass(item)" (keydown.enter)="selectPass(item)">
       <div class="icon-box">
         <ion-icon [name]="item.icon"></ion-icon>
       </div>
 
       <div class="info-box">
-        <span class="sigla">{{ item.sigla }}</span>
+        <span class="sigla">{{ item.acronym }}</span>
         <span class="desc">{{ item.desc }}</span>
       </div>
 
       <ion-icon name="chevron-forward" class="arrow-icon"></ion-icon>
       <ion-ripple-effect></ion-ripple-effect>
     </div>
+    }
   </div>
 </ion-content>
 
@@ -45,13 +41,47 @@
       <ion-icon name="home"></ion-icon>
       <ion-label>Início</ion-label>
     </ion-tab-button>
-    <ion-tab-button tab="senhas" routerLink="/senhas">
+    <ion-tab-button tab="painel" routerLink="/painel">
       <ion-icon name="list"></ion-icon>
-      <ion-label>Senhas</ion-label>
+      <ion-label>Painel</ion-label>
     </ion-tab-button>
-    <ion-tab-button tab="mais" routerLink="/mais">
+    <!-- <ion-tab-button tab="mais" routerLink="/mais">
       <ion-icon name="ellipsis-horizontal"></ion-icon>
       <ion-label>Mais</ion-label>
-    </ion-tab-button>
+    </ion-tab-button> -->
   </ion-tab-bar>
 </ion-footer>
+} @else {
+<ion-content class="confirmation-content">
+  @if (generatedPass; as pass) {
+    <main class="confirmation-page">
+    <div class="success-icon" aria-hidden="true">
+      <ion-icon name="checkmark"></ion-icon>
+    </div>
+
+    <h1>Senha emitida!</h1>
+
+    <section class="ticket-card" aria-label="Detalhes da senha emitida">
+      <p class="ticket-label">Sua senha é</p>
+      <p class="ticket-number">{{ pass.ticketNumber }}</p>
+      <p class="ticket-date">{{ pass.creationDate | date:'dd/MM/yyyy - HH:mm' }}</p>
+    </section>
+
+    <section class="ticket-details">
+      <div class="detail-row">
+        <ion-icon name="person-outline" aria-hidden="true"></ion-icon>
+        <div>
+          <span class="detail-label">Tipo</span>
+          <strong>{{ pass.type }}</strong>
+        </div>
+      </div>
+
+    </section>
+
+    <ion-button class="home-button" expand="block" routerLink="/inicio">
+      Voltar para início
+    </ion-button>
+  </main>
+  }
+</ion-content>
+}
