@@ -40,7 +40,27 @@ const routes: Routes = [
   {
     path: 'auditoria',
     loadChildren: () => import('./auditoria/auditoria.module').then( m => m.AuditoriaPageModule)
+  },  {
+    path: 'painel-chamadas',
+    loadChildren: () => import('./painel-chamadas/painel-chamadas.module').then( m => m.PainelChamadasPageModule)
+  },
+  {
+    path: 'fila-atendimento',
+    loadChildren: () => import('./fila-atendimento/fila-atendimento.module').then( m => m.FilaAtendimentoPageModule)
+  },
+  {
+    path: 'atendimento',
+    loadChildren: () => import('./atendimento/atendimento.module').then( m => m.AtendimentoPageModule)
+  },
+  {
+    path: 'iniciar-atendimento',
+    loadChildren: () => import('./iniciar-atendimento/iniciar-atendimento.module').then( m => m.IniciarAtendimentoPageModule)
+  },
+  {
+    path: 'chamar-novamente',
+    loadChildren: () => import('./chamar-novamente/chamar-novamente.module').then( m => m.ChamarNovamentePageModule)
   }
+
 
 ];
 @NgModule({

@@ -1,24 +1,49 @@
-<ion-header [translucent]="true">
-  <ion-toolbar>
-    <ion-title>auditoria</ion-title>
+<ion-header class="ion-no-border">
+  <ion-toolbar class="header-azul">
+    <ion-buttons slot="start">
+      <ion-back-button defaultHref="/inicio-atendente" text=""></ion-back-button>
+    </ion-buttons>
+    <ion-title class="titulo-header">Auditoria</ion-title>
   </ion-toolbar>
 </ion-header>
 
-<ion-content [fullscreen]="true">
-  <ion-header collapse="condense">
-    <ion-toolbar>
-      <ion-title size="large">auditoria</ion-title>
-    </ion-toolbar>
-  </ion-header>
+<ion-content class="ion-padding bg-cinza">
+  <h2 class="subtitulo-auditoria">Histórico de Atendimentos</h2>
 
-  <p>
-    <b>O relatório de auditoría deverá registrar:</b>
-    atendente;
-    guichè;
-    senha;
-    horário da primeira chamada;
-    horário da segunda chamada, se houver;
-    horário de inicio do atendimento;
-    horário de finalização.
-<p>
+  <div class="card-tabela-auditoria">
+    <ion-grid class="ion-no-padding">
+      <!-- Cabeçalho da Tabela -->
+      <ion-row class="cabecalho-auditoria">
+        <ion-col size="3">Atendente</ion-col>
+        <ion-col size="2" class="ion-text-center">Guichê</ion-col>
+        <ion-col size="3" class="ion-text-center">Senha</ion-col>
+        <ion-col size="2" class="ion-text-center">Início</ion-col>
+        <ion-col size="2" class="ion-text-right">Fim</ion-col>
+      </ion-row>
+
+      <!-- Linhas da Tabela -->
+      <ion-row class="linha-auditoria ion-align-items-center" *ngFor="let reg of registros">
+        <ion-col size="3" class="texto-atendente">{{ reg.atendente }}</ion-col>
+        <ion-col size="2" class="ion-text-center texto-guiche-num">{{ reg.guiche }}</ion-col>
+        <ion-col size="3" class="ion-text-center">
+          <span class="badge-senha" [style.color]="reg.corSenha">{{ reg.senha }}</span>
+        </ion-col>
+        <ion-col size="2" class="ion-text-center texto-hora">{{ reg.inicio }}</ion-col>
+        <ion-col size="2" class="ion-text-right texto-hora">{{ reg.fim }}</ion-col>
+      </ion-row>
+    </ion-grid>
+  </div>
 </ion-content>
+
+<ion-footer class="ion-no-border">
+  <div class="footer-nav">
+    <div class="nav-item" routerLink="/inicio-atendente">
+      <ion-icon name="home"></ion-icon>
+      <span>Início</span>
+    </div>
+    <div class="nav-item ativo">
+      <ion-icon name="menu"></ion-icon>
+      <span>Auditoria</span>
+    </div>
+  </div>
+</ion-footer>

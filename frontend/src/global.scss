@@ -35,3 +35,87 @@
 /* @import "@ionic/angular/css/palettes/dark.always.css"; */
 /* @import "@ionic/angular/css/palettes/dark.class.css"; */
 @import "@ionic/angular/css/palettes/dark.system.css";
+
+/* Estilos do Projeto nassauTickets */
+.header-azul {
+  --background: #0A4DA2;
+  --color: #ffffff;
+}
+
+.bg-cinza {
+  --background: #F4F7FB;
+}
+
+.subtitulo {
+  text-align: center;
+  font-size: 16px;
+  font-weight: 700;
+  color: #1e293b;
+  margin-top: 8px;
+  margin-bottom: 16px;
+}
+
+.card-tabela {
+  background: #ffffff;
+  border-radius: 12px;
+  padding: 12px 8px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+}
+
+.cabecalho-grid {
+  font-size: 12px;
+  font-weight: 700;
+  color: #64748b;
+  border-bottom: 1px solid #e2e8f0;
+  padding-bottom: 8px;
+  margin-bottom: 6px;
+}
+
+.linha-grid {
+  font-size: 13px;
+  color: #334155;
+  padding: 10px 0;
+  border-bottom: 1px solid #f1f5f9;
+}
+
+.linha-grid:last-child {
+  border-bottom: none;
+}
+
+.footer-nav {
+  background: #ffffff;
+  border-top: 1px solid #e2e8f0;
+  display: flex;
+  justify-content: space-around;
+  padding: 8px 0;
+}
+
+.nav-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  font-size: 11px;
+  color: #64748b;
+  text-decoration: none;
+  cursor: pointer;
+}
+  ion-icon {
+    font-size: 22px;
+    margin-bottom: 2px;
+  }
+
+  &.ativo {
+    color: #0A4DA2;
+    font-weight: 700;
+  }
+ion-toast.ticket-exists-toast {
+  --background: #0d3b87;
+  --color: #ffffff;
+  --border-radius: 12px;
+  --box-shadow: 0 6px 18px rgb(13 59 135 / 24%);
+}
+
+ion-toast.ticket-exists-toast::part(container) {
+  margin-inline-start: auto;
+  margin-inline-end: 16px;
+}
