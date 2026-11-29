@@ -1,0 +1,49 @@
+<ion-header class="ion-no-border">
+  <ion-toolbar class="header-azul">
+    <ion-buttons slot="start">
+      <ion-back-button defaultHref="/inicio-atendente" text=""></ion-back-button>
+    </ion-buttons>
+    <ion-title class="titulo-header">Auditoria</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content class="ion-padding bg-cinza">
+  <h2 class="subtitulo-auditoria">Histórico de Atendimentos</h2>
+
+  <div class="card-tabela-auditoria">
+    <ion-grid class="ion-no-padding">
+      <!-- Cabeçalho da Tabela -->
+      <ion-row class="cabecalho-auditoria">
+        <ion-col size="3">Atendente</ion-col>
+        <ion-col size="2" class="ion-text-center">Guichê</ion-col>
+        <ion-col size="3" class="ion-text-center">Senha</ion-col>
+        <ion-col size="2" class="ion-text-center">Início</ion-col>
+        <ion-col size="2" class="ion-text-right">Fim</ion-col>
+      </ion-row>
+
+      <!-- Linhas da Tabela -->
+      <ion-row class="linha-auditoria ion-align-items-center" *ngFor="let reg of registros">
+        <ion-col size="3" class="texto-atendente">{{ reg.atendente }}</ion-col>
+        <ion-col size="2" class="ion-text-center texto-guiche-num">{{ reg.guiche }}</ion-col>
+        <ion-col size="3" class="ion-text-center">
+          <span class="badge-senha" [style.color]="reg.corSenha">{{ reg.senha }}</span>
+        </ion-col>
+        <ion-col size="2" class="ion-text-center texto-hora">{{ reg.inicio }}</ion-col>
+        <ion-col size="2" class="ion-text-right texto-hora">{{ reg.fim }}</ion-col>
+      </ion-row>
+    </ion-grid>
+  </div>
+</ion-content>
+
+<ion-footer class="ion-no-border">
+  <div class="footer-nav">
+    <div class="nav-item" routerLink="/inicio-atendente">
+      <ion-icon name="home"></ion-icon>
+      <span>Início</span>
+    </div>
+    <div class="nav-item ativo">
+      <ion-icon name="menu"></ion-icon>
+      <span>Auditoria</span>
+    </div>
+  </div>
+</ion-footer>
