@@ -57,6 +57,8 @@ p{
 
 // Cmpos de usuário e senha
 ion-item {
+  --color: #0E417F;
+  --border-color: #c7d9ee;
   --background: #ffffff;
   --border-radius: 8px;
   --border-width: 1px;
@@ -92,4 +94,16 @@ ion-button[fill="clear"] {
   --color: #0866e8;
   --border-color: transparent;
   --box-shadow: none;
+}
+
+ion-input {
+    --color: #0E417F !important;
+    --placeholder-color: #5a7fa8 !important;
+    --highlight-color-focused: #216ae7 !important;
+    color: #0E417F !important;
+    text-align: left !important;
+}
+
+ion-input::part(label) {
+    color: #0E417F !important;
 }
