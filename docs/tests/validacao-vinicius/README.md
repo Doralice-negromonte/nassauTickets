@@ -232,3 +232,24 @@ O histórico apresentou cinco registros com atendente, guichê, senha, início e
 ### Resultado do teste
 
 Aprovado para a verificação descrita.
+
+## 12. Validação da tela de Painel de chamadas
+
+- **Arquivo da evidência:** 12-painel.jpg
+- **Ambiente do teste:** `http://localhost:4200/painel-chamadas`
+- **Data do teste:** 29/11/2026
+- **Responsável pelo registro:** Vinicius Costa (execução assistida)
+
+### Descrição do teste
+
+Abrir o painel público e conferir as últimas chamadas exibidas.
+
+### Elementos validados na tela
+
+A tabela apresentou cinco senhas, de 005 a 001, com guichê e horário. A primeira linha mostrou 005, Guichê 2, às 09:38.
+
+![Painel de chamadas](12-painel.jpg)
+
+### Resultado do teste
+
+Aprovado para a verificação descrita.
