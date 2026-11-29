@@ -148,3 +148,24 @@ O sistema apresentou SP 001 como prioritária, com status “Aguardando” e gui
 ### Resultado do teste
 
 Aprovado para a verificação descrita.
+
+## 8. Validação da tela de Chamar novamente
+
+- **Arquivo da evidência:** 08-rechamada.jpg
+- **Ambiente do teste:** `http://localhost:4200/chamar-novamente`
+- **Data do teste:** 29/11/2026
+- **Responsável pelo registro:** Vinicius Costa (execução assistida)
+
+### Descrição do teste
+
+Abrir a confirmação de rechamada e selecionar “Cancelar”.
+
+### Elementos validados na tela
+
+A confirmação identificou SP 001 e perguntou se a senha deveria ser chamada de novo. Cancelar retornou à tela de atendimento com a mesma senha.
+
+![Chamar novamente](08-rechamada.jpg)
+
+### Resultado do teste
+
+Aprovado para a verificação descrita.
