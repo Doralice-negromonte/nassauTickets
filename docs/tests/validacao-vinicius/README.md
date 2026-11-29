@@ -211,3 +211,24 @@ O seletor de período mostrou “Selecionar”. Os indicadores exibiram traços 
 ### Resultado do teste
 
 Estado inicial verificado. Os cálculos por período ficaram fora desta verificação.
+
+## 11. Validação da tela de Auditoria
+
+- **Arquivo da evidência:** 11-auditoria.jpg
+- **Ambiente do teste:** `http://localhost:4200/auditoria`
+- **Data do teste:** 29/11/2026
+- **Responsável pelo registro:** Vinicius Costa (execução assistida)
+
+### Descrição do teste
+
+Abrir a aba Auditoria a partir de Relatórios.
+
+### Elementos validados na tela
+
+O histórico apresentou cinco registros com atendente, guichê, senha, início e fim. A primeira linha mostrou Ana, guichê 1, SP 001, das 09:20 às 09:40. O teste verificou a apresentação do histórico.
+
+![Auditoria](11-auditoria.jpg)
+
+### Resultado do teste
+
+Aprovado para a verificação descrita.
