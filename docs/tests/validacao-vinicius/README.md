@@ -127,3 +127,24 @@ A tabela mostrou número, tipo, status e posição. A senha 011 apareceu como SG
 ### Resultado do teste
 
 Aprovado para a verificação descrita.
+
+## 7. Validação da tela de Próxima chamada
+
+- **Arquivo da evidência:** 07-atendimento.jpg
+- **Ambiente do teste:** `http://localhost:4200/atendimento`
+- **Data do teste:** 29/11/2026
+- **Responsável pelo registro:** Vinicius Costa (execução assistida)
+
+### Descrição do teste
+
+Selecionar “Chamar próxima senha” na área do atendente.
+
+### Elementos validados na tela
+
+O sistema apresentou SP 001 como prioritária, com status “Aguardando” e guichê a definir. Estavam disponíveis iniciar, cancelar e chamar novamente.
+
+![Próxima chamada](07-atendimento.jpg)
+
+### Resultado do teste
+
+Aprovado para a verificação descrita.
