@@ -190,3 +190,24 @@ A tela exibiu SP 001, Guichê 2, tipo Prioritária e cronômetro em execução. 
 ### Resultado do teste
 
 Tela verificada com a observação registrada acima.
+
+## 10. Validação da tela de Relatórios
+
+- **Arquivo da evidência:** 10-relatorios.jpg
+- **Ambiente do teste:** `http://localhost:4200/relatorios`
+- **Data do teste:** 29/11/2026
+- **Responsável pelo registro:** Vinicius Costa (execução assistida)
+
+### Descrição do teste
+
+Abrir Relatórios após finalizar o atendimento e observar o estado inicial do painel.
+
+### Elementos validados na tela
+
+O seletor de período mostrou “Selecionar”. Os indicadores exibiram traços e a tabela informou “Nenhum dado disponível”. A captura registra a tela antes de escolher um período.
+
+![Relatórios](10-relatorios.jpg)
+
+### Resultado do teste
+
+Estado inicial verificado. Os cálculos por período ficaram fora desta verificação.
