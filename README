@@ -1,70 +1,61 @@
 # nassauTickets
 
-## descrição;
+## Descrição
 O nassauTickets é um sistema de gerenciamento de chamados que permite aos usuários registrar solicitações de suporte e acompanhar seu andamento. Os responsáveis pelo atendimento podem classificar, atribuir e atualizar os chamados.
 
-## objetivo;
+## Objetivo
 O objetivo do sistema é centralizar as solicitações de suporte, facilitar a comunicação entre usuários e atendentes e oferecer maior controle sobre prazos e históricos de atendimento.
 
-
-## tecnologias utilizadas;
+## Tecnologias utilizadas
 - Ionico com angula
 - Node.js
+- Dados mockados
 
-## arquitetura ou visão geral do sistema;
-1. TUDO QUE FOI INSTALADO NO MOMENTO E NÃO DEVE ESTAR NO GITHUB FOI ADICIONADO EM _``.GITIGNORE``_
+## Arquitetura ou visão geral do sistema
+1. Tudo o que foi instalado e não dever estar no github está em _``.gitignore``_
 
 2. O nassauTickets é organizado em componentes que trabalham em conjunto para permitir o gerenciamento dos chamados.
 ```text
-Usuário
-   |
-   v
-Interface do sistema (Front-end)
-   |
-   v
+      Usuário
+          ↓
+Interface do sistema 
+          ↓
 Funcionalidades do sistema
+          ↓
+   Dados mockados
 ```
 
 * **Usuário:** utiliza o sistema para acessar e gerenciar os chamados.
 * **Front-end:** apresenta as telas e permite a interação com o sistema.
 * **Funcionalidades do sistema:** responsáveis pelas ações e regras necessárias para o funcionamento do nassauTickets.
+* **Dados mockados:** Gera dado simulados que imitam a estrutura e o comportamento de dados reais.
 
-## instruções de instalação;
-- Pré-requisitos
-* Git
-* Node.js
-
-- Instalação
-1. Clone o repositório e acesse a pasta:
+## Clonagem
 ```bash
 git clone URL_DO_REPOSITORIO
-cd frontend
 ```
 
-2. Instale as dependências:
-```bash
-FAZER _``NPM I``_ DENTRO DA PASTA _``FRONTEND``_ QUANDO CLONAR PARA INSTALAR AS DEPENDENCIAS JÁ ADICIONADAS NO PROJETO
-```
+## Instruções de instalação
+- **Ter instalado:** Node.js
 
-## instruções de execução;
-1. USAR _``IONIC SERVE``_ DENTRO DA PASTA _``FRONTEND``_ PARA VER AS TELAS
+- **Clonar as dependências**
+1. Acesse a pasta **frontend**: ````cd frontend````
 
-2. O sistema estará disponível no endereço indicado pelo projeto, geralmente: ````http://localhost:3000````
 
-## informações necessárias para configuração;
-**CRIAR FRONT-END COM IONIC**
-1.  Ionic CLI: ``npm install -g @ionic/clinpm install -g @ionic/cli``
+2. Instale as dependências: ````npm i````
 
-2. Gerar projeto: ``ionic start frontend tabs --type=angular``
+## Instruções de execução
+1. Acesse a pasta ````frontend```` usando ````cd frontend````
+2. Execute ````ionic serve```` no terminal
+3. O sistema estará disponível no endereço indicado pelo projeto, geralmente: ````http://localhost:3000````
 
-**ROTAS E TELAS**
-- Comandos utilizados
-1. ionic generate page inicio
-2. ionic generate page emitir-senha
-3. ionic generate page login-atendente
-4. ionic generate page inicio-atendente
-5. ionic generate page relatorios
-6. ionic generate page auditoria
+## Informações necessárias para configuração
+1. **Criar projeto** 
+- Ionic CLI: ``npm install -g @ionic/clinpm install -g @ionic/cli``
+
+2. **Gerar frontend:** ``ionic start frontend tabs --type=angular``
+
+3. **Rotas e telas**: Geradas usando ````ionic generate page [nome da pasta]````
 
 
 ## Membros (identificação e papéis dos membros);
@@ -79,16 +70,14 @@ FAZER _``NPM I``_ DENTRO DA PASTA _``FRONTEND``_ QUANDO CLONAR PARA INSTALAR AS 
 | Vinicius Costa Simões Ferreira Lopes    | 01796490  | Testador          |
 
 
-## informações sobre branches;
-- O projeto utiliza branches para organizar o desenvolvimento e evitar alterações diretamente na versão principal.
+## Informações sobre branches
+O projeto utiliza branches para organizar o desenvolvimento e evitar alterações diretamente na versão principal.
 1. main: versão principal e estável do projeto.
 2. dev: desenvolvimento e integração de novas funcionalidades.
 
-## demais informações necessárias para utilização do sistema.
-1. Para utilizar o nassauTickets, o usuário deve realizar o login no sistema e possuir as permissões necessárias para acessar suas funcionalidades.
+## Demais informações necessárias para utilização do sistema
+1. **Como utilizar o nassauTickets:** o usuário deve realizar o login no sistema e possuir as permissões necessárias para acessar suas funcionalidades. Após o acesso, é possível criar, visualizar e acompanhar chamados de acordo com o tipo de usuário e suas permissões.
 
-2. Após o acesso, é possível criar, visualizar e acompanhar chamados de acordo com o tipo de usuário e suas permissões.
-
-3. LOGIN
+3. **Como fazer login no sistema**
 - Usuario: atendente
 - Senha: 1234
